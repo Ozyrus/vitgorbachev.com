@@ -1,0 +1,84 @@
+/* vitgorbachev.com: one stylesheet for every page. Source Serif 4 (SIL Open Font License, fonts/LICENSE-Source-Serif-4.txt). */
+@font-face{font-family:"Source Serif";src:url(fonts/serif-latin-normal.woff2) format("woff2");font-weight:400 650;font-display:swap}
+@font-face{font-family:"Source Serif";src:url(fonts/serif-latin-italic.woff2) format("woff2");font-weight:400 650;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Serif";src:url(fonts/serif-cyrillic-normal.woff2) format("woff2");font-weight:400 650;unicode-range:U+0400-045F,U+2116;font-display:swap}
+@font-face{font-family:"Source Serif";src:url(fonts/serif-cyrillic-italic.woff2) format("woff2");font-weight:400 650;font-style:italic;unicode-range:U+0400-045F,U+2116;font-display:swap}
+
+:root{color-scheme:light dark;--bg:#fffefa;--ink:#1b1b1b;--soft:#66655f;--rule:#dcd9cf;--tag:#edf0f7;--tagink:#34477d;--note:#f5f6fa}
+@media (prefers-color-scheme:dark){:root{--bg:#17171a;--ink:#e7e5df;--soft:#a3a19a;--rule:#36363c;--tag:#262a36;--tagink:#b3c0ee;--note:#1e2029}}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Source Serif",Georgia,"Times New Roman",serif;font-kerning:normal}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--soft);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-color:currentColor}
+a:focus-visible{outline:2px solid var(--tagink);outline-offset:2px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--bg);padding:6px 10px}
+.skip:focus{left:12px;z-index:9}
+
+.top{max-width:1060px;margin:0 auto;padding:28px 24px 0;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:space-between}
+.name{font-variant:small-caps;letter-spacing:.04em;font-size:22px;font-weight:600;text-decoration:none;margin:0;line-height:1.3}
+.name a{text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:16px}
+.top nav a{text-decoration:none;color:var(--soft);padding:6px 0}
+.top nav a:hover{color:var(--ink)}
+main{max-width:1060px;margin:0 auto;padding:0 24px 72px}
+
+.intro{font-size:23px;line-height:1.45;max-width:36em;margin:56px 0 18px}
+.interests{color:var(--soft);font-size:17px;max-width:42em;margin:0 0 56px}
+.sc{font-variant:small-caps;letter-spacing:.05em;color:var(--ink)}
+h2{font-variant:small-caps;letter-spacing:.06em;font-weight:600;font-size:20px;line-height:1.3;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px}
+section{margin-bottom:52px;scroll-margin-top:16px}
+
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:7px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:baseline}
+.list .t{grid-column:1}
+.list .d{grid-column:2;grid-row:1;color:var(--soft);font-size:15px;white-space:nowrap;font-variant-numeric:oldstyle-nums}
+.list .sub{grid-column:1/3;color:var(--soft);font-size:16px;line-height:1.4}
+.with{font-size:13px;font-style:italic;color:var(--tagink);background:var(--tag);padding:1px 6px;border-radius:3px;white-space:nowrap}
+.co{font-size:13px;font-style:italic;color:var(--soft);white-space:nowrap}
+.note{font-size:15px;color:var(--soft);margin:10px 0 0}
+
+.work{border-collapse:collapse;width:100%;font-size:17px}
+.work td{padding:6px 14px 6px 0;vertical-align:baseline;border-bottom:1px solid var(--rule)}
+.work td:first-child{color:var(--soft);white-space:nowrap;font-variant-numeric:oldstyle-nums;width:5.5em}
+.work td:last-child{color:var(--soft);text-align:right;padding-right:0;white-space:nowrap}
+.work i{color:var(--soft);display:block;font-size:15.5px}
+footer{max-width:1060px;margin:0 auto;padding:0 24px 40px;color:var(--soft);font-size:14px}
+
+/* article pages */
+.art{max-width:760px}
+.art h1{font-size:44px;line-height:1.1;font-weight:600;text-align:center;margin:56px 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.tags{text-align:center;font-size:15px;color:var(--soft);font-style:italic;margin:0 0 16px}
+.abstract{font-style:italic;text-align:center;font-size:18.5px;line-height:1.5;margin:0 auto 14px;max-width:34em}
+.meta{text-align:center;font-size:15px;color:var(--soft);margin:0 0 30px}
+.byline{border:1px solid var(--rule);border-left:3px solid var(--tagink);background:var(--note);padding:12px 16px;font-size:15.5px;line-height:1.45;margin:0 0 34px}
+.sample{border:1px dashed var(--soft);padding:10px 14px;font-size:15.5px;margin:28px 0 0;text-align:center}
+.body{display:grid;grid-template-columns:190px minmax(0,1fr);gap:36px}
+.toc{font-size:15px;border:1px solid var(--rule);padding:12px 14px;align-self:start;position:sticky;top:20px}
+.toc ol{margin:0;padding-left:1.2em}
+.toc li{padding:3px 0}
+.toc a{text-decoration:none}
+.text p{margin:0 0 1em}
+.text h2{font-variant:normal;letter-spacing:0;font-size:22px;border:0;padding:0;margin:1.4em 0 .5em}
+.text h2:first-child{margin-top:0}
+.q{font-size:21px;line-height:1.4;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 0;margin:6px 0 20px}
+.q span{display:block;font-size:16px;color:var(--soft);margin-top:6px}
+.bars{list-style:none;padding:0;margin:0 0 10px;font-size:15.5px}
+.bars li{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2em;gap:10px;align-items:center;padding:3px 0}
+.bars i{display:block;height:9px;background:var(--ink)}
+.bars b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.cap{font-size:14.5px;color:var(--soft)}
+
+@media (max-width:760px){
+ body{font-size:17px}
+ .cols{grid-template-columns:1fr;gap:0}
+ .intro{font-size:20px;margin-top:36px}
+ .interests{margin-bottom:44px}
+ .work td:last-child{display:none}
+ .art h1{font-size:32px;margin-top:40px}
+ .body{grid-template-columns:1fr;gap:20px}
+ .toc{position:static}
+}
+@media print{.top nav,.skip{display:none}body{background:#fff;color:#000}}
